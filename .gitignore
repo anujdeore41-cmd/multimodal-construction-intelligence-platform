@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# Uploaded test images
+construction-intelligence/backend/uploads/
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db

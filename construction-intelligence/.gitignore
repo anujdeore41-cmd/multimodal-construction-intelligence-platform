@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Uploaded construction images
+backend/uploads/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
